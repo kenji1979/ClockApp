@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --bg-sky: #e8f4fc;
+  --bg-card: #fff9f5;
+  --accent-mint: #b8e8d5;
+  --accent-lavender: #d4c4f5;
+  --accent-peach: #ffd8c8;
+  --text-main: #3d4a5c;
+}
+
+body {
+  color: var(--text-main);
+  background: linear-gradient(
+    165deg,
+    var(--bg-sky) 0%,
+    #f5ecf8 45%,
+    #fdf6ee 100%
+  );
+  min-height: 100dvh;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Safe area for iPad / PWA */
+.safe-pad {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
