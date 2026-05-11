@@ -1,0 +1,11 @@
+{
+  "name": "とけいバトルアドベンチャー",
+  "short_name": "とけいバトル",
+  "description": "ちょっきょうのじかんをまなぶ、きょうりゅうとなかまたちのだんじょんバトル",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8f4fc",
+  "theme_color": "#e8f4fc",
+  "orientation": "landscape-primary",
+  "lang": "ja"
+}
